@@ -1,4 +1,4 @@
-# Field Data Collection with the Blue Robotics BlueBoat
+# Environmental Data Collection with the Blue Robotics BlueBoat
 
 Welcome to the BlueBoat documentation developed by the iCORE Laboratory at Louisiana State University (LSU).
 

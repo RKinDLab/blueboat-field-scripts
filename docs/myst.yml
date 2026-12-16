@@ -3,7 +3,7 @@ version: 1
 project:
   id: b6d7c9ce-376b-4f9d-bd55-88da7fb16c33
   title: Environment Data Collection With BlueRobotics BlueBloat
-  github: https://github.com/Stein-NKND/blueboat-field-scripts
+  github: https://github.com/RKinDLab/blueboat-field-scripts
 
   toc:
     - file: index.md
